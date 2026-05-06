@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro CEP para entrega</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <div class="container">
+            <h2>Endereço para entrega</h2>
+            <form id="formulario" method="post">
+                <input type="number" name="cep" id="cep" placeholder="CEP (00.000-000)" required>
+                <input type="text" name="logradouro" id="logradouro" placeholder="Logradouro" required>
+                <input type="number" name="numero" id="numero" placeholder="Numero" required>
+                <input type="text" name="bairro" id="bairro" placeholder="Bairro" required>
+                <input type="text" name="cidade" id="cidade" placeholder="Cidade" required>
+                <input type="text" name="estado" id="estado" placeholder="Estado" required>
+                
+
+                <button type="submit" id="cadastrar">Cadastrar</button>
+                <button type="reset" id="limpar-dados">Limpar dados</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
